@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kiosk-support-archive"
+description = "Kiosk Support Archive"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+kiosk-support-archive = "kiosk_support_archive:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["kiosk_support_archive"]
